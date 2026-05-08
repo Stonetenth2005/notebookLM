@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+langchain==0.3.7
+langchain-community
+langchain-core>=1.3.3
+langchain-huggingface
+langchain-chroma
+chromadb
+pypdf
+sentence-transformers
+huggingface-hub
+python-dotenv
